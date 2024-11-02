@@ -1,5 +1,8 @@
 Welcome to the KITHacking wiki!
 
+# Important links
+- [pmwiki](https://etit-kit.4lima.de/)
+
 # Current submodules
 ## pdf_modules_extractor
 - Fetch a PDF like this [https://www.etit.kit.edu/rd_download/SGS/ETIT/empfohlene%20Wahlmodule/VR09_empfohlene_Wahlmodule.pdf](https://www.etit.kit.edu/rd_download/SGS/ETIT/empfohlene%20Wahlmodule/VR09_empfohlene_Wahlmodule.pdf).
