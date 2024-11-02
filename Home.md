@@ -28,3 +28,25 @@ Welcome to the KITHacking wiki!
 ```
 - which looks like this in pmwiki:
 ![image](https://github.com/user-attachments/assets/3cdd2da2-4578-427c-9c92-2f44c67de937)
+
+## specializations_extractor
+- Fetch a website like this from Campus [https://campus.studium.kit.edu/events/audience.php#!campus/all/audience.asp?gguid=0xE96722041C66402BAA4EA0380BEC8E3D](https://campus.studium.kit.edu/events/audience.php#!campus/all/audience.asp?gguid=0xE96722041C66402BAA4EA0380BEC8E3D)
+![image](https://github.com/user-attachments/assets/4895972a-c73b-4772-bfe1-05ae48e02a45)
+- Convert it to a pmwiki text like this
+```
+* [[2302117 Measurement Technology | 2302117 Measurement Technology]]
+* [[2302118 Exercise for 2302117 Measurement Technology | 2302118 Exercise for 2302117 Measurement Technology]]
+* [[2303183 Optimization of Dynamic Systems | 2303183 Optimization of Dynamic Systems]]
+* [[2303185 Übungen zu 2303183 Optimization of Dynamic Systems | 2303185 Übungen zu 2303183 Optimization of Dynamic Systems]]
+* [[2306357 Leistungselektronische Systeme in der Energietechnik | 2306357 Leistungselektronische Systeme in der Energietechnik]]
+* [[2306358 Übung zu 2306357 Leistungselektronische Systeme in der Energietechnik | 2306358 Übung zu 2306357 Leistungselektronische Systeme in der Energietechnik]]
+* [[2307360 Hochspannungstechnik | 2307360 Hochspannungstechnik]]
+* [[2307362 Übungen zu 2307360 Hochspannungstechnik | 2307362 Übungen zu 2307360 Hochspannungstechnik]]
+* [[2307371 Elektrische Energienetze | 2307371 Elektrische Energienetze]]
+* [[2307373 Übungen zu 2307371 Elektrische Energienetze | 2307373 Übungen zu 2307371 Elektrische Energienetze]]
+* [[2307392 Hochspannungsprüftechnik | 2307392 Hochspannungsprüftechnik]]
+* [[2307394 Übungen zu 2307392 Hochspannungsprüftechnik | 2307394 Übungen zu 2307392 Hochspannungsprüftechnik]]
+```
+- which looks like this
+
+![image](https://github.com/user-attachments/assets/1f5f3ed0-4eeb-4501-b2fe-e76730835a8b)
